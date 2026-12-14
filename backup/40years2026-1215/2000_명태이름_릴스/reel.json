@@ -1,0 +1,10 @@
+{"template":"list","label":"마흔의 겨울","voice_tsv":"/opt/w/3/r/lines.tsv","scenes":[
+{"kind":"hook","badge":"알쓸명태","lines":["m01"],"kicker":"을지로 노가리의 정체","title":"명태 이름만\n*6개*","sub":"","photo":"/opt/w/3/r/photos/hwangtae_fish.jpg","credit":"예시 사진 sansanaiys · CC BY 2.5 · Wikimedia Commons"},
+{"kind":"photo","lines":["m02"],"caption":"1 *생태*\n안 얼리고 안 말린 것","photo":"/opt/w/3/r/photos/market.jpg","credit":"자료 사진 Gaël Chardon · CC BY-SA 2.0 · Wikimedia Commons"},
+{"kind":"photo","lines":["m03"],"caption":"2 *동태*\n꽁꽁 얼린 것","photo":"/opt/w/3/r/photos/dongtae.jpg","credit":"예시 사진 cryb9191 · CC BY 4.0 · Wikimedia Commons"},
+{"kind":"photo","lines":["m04"],"caption":"3 *황태*\n덕장에서 얼었다 녹았다","photo":"/opt/w/3/r/photos/hwangtae_fish.jpg","credit":"예시 사진 sansanaiys · CC BY 2.5 · Wikimedia Commons"},
+{"kind":"photo","lines":["m05"],"caption":"4 *북어*\n바싹 말린 것","photo":"/opt/w/3/r/photos/bugeopo.jpg","credit":"예시 사진 국립국어원 · CC BY-SA 2.0 KR · Wikimedia Commons"},
+{"kind":"photo","lines":["m06"],"caption":"5 *코다리*\n반만 꾸덕하게","photo":"/opt/w/3/r/photos/kodari.jpg","credit":"예시 사진 cmooky · CC BY 2.5 · Wikimedia Commons"},
+{"kind":"photo","lines":["m07"],"caption":"6 *노가리*\n어린 명태 말린 것","photo":"/opt/w/3/c/photos/alley_night.jpg","credit":"자료 사진 Seoul Tourism Organization · 공공누리 제1유형 · Wikimedia Commons"},
+{"kind":"end","lines":["m08"]}],
+"subs":{"m01":"을지로 노가리, 사실 이것도 명태. 이름만 6개","m02":"1 생태: 얼리지도 말리지도 않은 갓 잡은 그대로","m03":"2 동태: 꽁꽁 얼린 명태, 겨울 찌개에 딱","m04":"3 황태: 덕장에서 얼었다 녹았다 노랗게","m05":"4 북어: 바싹 말려 딱딱하게","m06":"5 코다리: 반만 꾸덕하게, 조림으로","m07":"6 노가리: 어린 명태 말린 것, 생맥주 짝꿍","m08":"몇 개 알고 있었어요? 댓글로 숫자만!"}}
